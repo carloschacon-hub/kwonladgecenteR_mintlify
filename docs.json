@@ -1,0 +1,30 @@
+﻿{
+    "$schema":  "https://mintlify.com/docs.json",
+    "name":  "digital.morelos",
+    "logo": {
+        "light": "/images/digital.morelos.svg",
+        "dark": "/images/digital.morelos.svg"
+    },
+    "favicon": "/images/logo_morelos.svg",
+    "navigation":  [
+                       {
+                           "group":  "Docs",
+                           "pages":  [
+                                         "firma-electronica/crea-llave-mx-empresa",
+                                         "firma-electronica/crea-llave-mx-persona",
+                                         "firma-electronica/introduccion",
+                                         "introduccion",
+                                         "introduccion/llave-mx",
+                                         "servicios/refrendo",
+                                         "servicios/refrendo-persona-fisica",
+                                         "servicios/refrendo-persona-moral",
+                                         "servicios/renovacion-de-licencia",
+                                         "servicios/vehiculares",
+                                         "servicios/verificacion-vehicular",
+                                         "soporte/contacto",
+                                         "soporte/index",
+                                         "soporte/preguntas-frecuentes"
+                                     ]
+                       }
+                   ]
+}
